@@ -1,0 +1,1240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>N.C Tutoring | VCE Tutoring with Noah Chehata</title>
+<meta name="description" content="Premium VCE tutoring from a top 0.1% graduate. Biology, Chemistry, English Language, French, Italian. Proprietary booklets, structured methodology, exam-focused mentorship.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg0:#eef2f8;--bg1:#ffffff;--navy:#13315c;--ink:#0e2747;--ink2:#485a72;--ink3:#8090a5;--gold:#f5821f;--gold2:#dd6a08;--green:#15a06b;--stroke:rgba(14,39,71,.10);--stroke2:rgba(14,39,71,.18);--gstroke:rgba(245,130,31,.42);--glass:linear-gradient(180deg,#ffffff,#f4f7fc);--ggrad:linear-gradient(120deg,#ffa040,#f5821f 52%,#e2700a);--ff-d:'Fraunces',Georgia,serif;--ff-b:'Inter',system-ui,sans-serif}
+html{scroll-behavior:smooth}
+body{font-family:var(--ff-b);background:var(--bg0);color:var(--ink);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:rgba(245,130,31,.22)}
+h1,h2,h3,h4,h5{font-family:var(--ff-d);font-weight:450;letter-spacing:-.4px}
+h1 em,h2 em,h3 em,p em{font-style:italic}
+.gt{background:var(--ggrad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.5rem}
+.wrap-narrow{max-width:880px;margin:0 auto;padding:0 1.5rem}
+.sec{padding:5.5rem 0;position:relative}
+.sec-sm{padding:3.5rem 0;position:relative}
+.sec-head{max-width:780px;margin:0 auto 3rem;text-align:center}
+.sec-head h2{font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.12;margin:1.1rem 0 .9rem}
+.sec-head p{color:var(--ink2);font-size:1rem;line-height:1.8}
+.eyebrow{display:inline-flex;align-items:center;gap:.55rem;padding:.45rem 1.05rem;border:1px solid var(--gstroke);border-radius:99px;background:rgba(245,130,31,.07);color:var(--gold2);font-size:.68rem;font-weight:700;letter-spacing:2.6px;text-transform:uppercase}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(245,130,31,.5)}70%{box-shadow:0 0 0 9px rgba(245,130,31,0)}100%{box-shadow:0 0 0 0 rgba(245,130,31,0)}}
+.js [data-reveal]{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.65,.25,1),transform .8s cubic-bezier(.2,.65,.25,1);transition-delay:var(--d,0s)}
+.js [data-reveal].in{opacity:1;transform:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.95rem 1.9rem;border-radius:99px;font-family:var(--ff-b);font-size:.76rem;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:transform .25s,box-shadow .25s,border-color .25s,color .25s}
+.btn-gold{background:var(--ggrad);color:#fff;box-shadow:0 6px 24px rgba(245,130,31,.22)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 36px rgba(245,130,31,.38)}
+.btn-ghost{background:rgba(255,255,255,.04);border-color:var(--stroke2);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--gstroke);color:var(--gold2);transform:translateY(-2px)}
+.btn-block{width:100%;border-radius:14px}
+.btn-lg{padding:1.15rem 2.4rem;font-size:.82rem}
+.card{background:var(--glass);border:1px solid var(--stroke);border-radius:24px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:transform .35s,border-color .35s,box-shadow .35s;position:relative}
+.card:hover{transform:translateY(-5px);border-color:rgba(245,130,31,.3);box-shadow:0 24px 50px -20px rgba(0,0,0,.6)}
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--ggrad);z-index:9500}
+.top-btn{position:fixed;bottom:1.6rem;left:1.6rem;z-index:8000;width:46px;height:46px;border-radius:50%;border:1px solid var(--stroke2);background:rgba(255,255,255,.9);box-shadow:0 6px 20px rgba(14,39,71,.12);backdrop-filter:blur(10px);color:var(--gold2);font-size:1rem;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:.35s}
+.top-btn.show{opacity:1;visibility:visible;transform:none}
+
+/* ---------- nav ---------- */
+nav{position:fixed;top:14px;left:0;right:0;z-index:8500;padding:0 1rem}
+.nav-inner{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem .7rem .6rem 1.4rem;border-radius:99px;border:1px solid var(--stroke);background:rgba(255,255,255,.72);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 6px 24px rgba(14,39,71,.06);transition:.3s}
+nav.scrolled .nav-inner{background:rgba(255,255,255,.93);border-color:var(--stroke2);box-shadow:0 10px 40px -10px rgba(14,39,71,.18)}
+.logo{font-family:var(--ff-d);font-size:1.25rem;letter-spacing:2px;color:var(--gold2);cursor:pointer;white-space:nowrap}
+.logo span{color:var(--ink);font-weight:300}
+.nav-links{display:flex;gap:1.6rem;align-items:center;list-style:none}
+.nav-links a{color:var(--ink2);font-size:.72rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer;transition:color .25s;text-decoration:none}
+.nav-links a:hover{color:var(--gold2)}
+.nav-cta{background:var(--ggrad);color:#fff!important;padding:.62rem 1.25rem;border-radius:99px;display:inline-block;transition:transform .25s}
+.nav-cta:hover{transform:translateY(-1px)}
+.burger{display:none;width:42px;height:42px;border-radius:50%;border:1px solid var(--stroke2);background:rgba(255,255,255,.04);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;flex-shrink:0}
+.burger i{display:block;width:16px;height:1.6px;background:var(--ink);transition:.3s;border-radius:2px}
+.burger.open i:nth-child(1){transform:translateY(6.6px) rotate(45deg)}
+.burger.open i:nth-child(2){opacity:0}
+.burger.open i:nth-child(3){transform:translateY(-6.6px) rotate(-45deg)}
+.m-menu{position:fixed;inset:0;z-index:8400;background:rgba(245,248,252,.97);backdrop-filter:blur(20px);display:flex;flex-direction:column;justify-content:center;padding:2.2rem;opacity:0;visibility:hidden;transition:.35s;overflow-y:auto}
+.m-menu.open{opacity:1;visibility:visible}
+.m-menu a{font-family:var(--ff-d);font-size:1.8rem;color:var(--ink);padding:.45rem 0;cursor:pointer;text-decoration:none}
+.m-menu a:hover{color:var(--gold2)}
+@media(max-width:940px){.nav-links{display:none}.burger{display:flex}}
+
+/* ---------- 1. VIDEO / HERO FUNNEL ---------- */
+.vhero{min-height:100vh;display:flex;align-items:center;padding:8rem 0 4rem;position:relative;overflow:hidden}
+.aurora i{position:absolute;border-radius:50%;filter:blur(110px);opacity:.5;will-change:transform}
+.a1{width:46vw;height:46vw;min-width:460px;min-height:460px;left:-12%;top:-18%;background:radial-gradient(circle,rgba(245,130,31,.20),transparent 62%);animation:dr1 26s ease-in-out infinite alternate}
+.a2{width:42vw;height:42vw;min-width:420px;min-height:420px;right:-14%;top:4%;background:radial-gradient(circle,rgba(19,49,92,.16),transparent 62%);animation:dr2 30s ease-in-out infinite alternate}
+@keyframes dr1{to{transform:translate(9vw,7vh) scale(1.12)}}
+@keyframes dr2{to{transform:translate(-7vw,9vh) scale(1.18)}}
+.vhero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(14,39,71,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(14,39,71,.05) 1px,transparent 1px);background-size:72px 72px;-webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 35%,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse 70% 60% at 50% 35%,#000 30%,transparent 75%)}
+.vhero-c{position:relative;z-index:2;width:100%;text-align:center}
+.vhero h1{font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.08;letter-spacing:-1.2px;margin:1.4rem auto 1.1rem;max-width:900px}
+.vhero-sub{font-size:1.05rem;color:var(--ink2);max-width:660px;margin:0 auto 2.4rem;line-height:1.75}
+.video-frame{max-width:860px;margin:0 auto 2.2rem;position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--stroke2);box-shadow:0 40px 90px -34px rgba(14,39,71,.45),0 0 60px -20px rgba(245,130,31,.2);background:#e7edf6}
+.video-frame::after{content:'';position:absolute;inset:0;border-radius:22px;border:1px solid rgba(245,130,31,.18);pointer-events:none}
+.video-ratio{position:relative;width:100%;aspect-ratio:16/9;background:linear-gradient(150deg,#e7edf6,#d8e2ef)}
+.video-ratio iframe,.video-ratio video{position:absolute;inset:0;width:100%;height:100%;border:0}
+/* placeholder shown until you paste an embed */
+.video-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;text-align:center;padding:1.5rem;cursor:pointer}
+.play-btn{width:78px;height:78px;border-radius:50%;background:var(--ggrad);display:flex;align-items:center;justify-content:center;box-shadow:0 14px 40px rgba(245,130,31,.4);transition:transform .3s}
+.video-ph:hover .play-btn{transform:scale(1.08)}
+.play-btn svg{width:30px;height:30px;margin-left:4px;fill:#fff}
+.video-ph .vt{font-family:var(--ff-d);font-size:1.25rem;color:var(--ink)}
+.video-ph .vs{font-size:.7rem;letter-spacing:2px;text-transform:uppercase;color:var(--ink3);font-weight:700}
+.vhero-ctas{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap;margin-bottom:2.4rem}
+.vhero-stats{display:flex;justify-content:center;gap:.8rem;flex-wrap:wrap}
+.hs{padding:.85rem 1.4rem;border-radius:16px;border:1px solid var(--stroke);background:var(--glass);min-width:130px}
+.hs b{display:block;font-family:var(--ff-d);font-size:1.55rem;font-weight:500;color:var(--gold2);line-height:1.05;font-variant-numeric:tabular-nums}
+.hs span{font-size:.56rem;letter-spacing:2px;text-transform:uppercase;color:var(--ink3);font-weight:700}
+.scroll-hint{margin-top:3rem;display:inline-flex;flex-direction:column;align-items:center;gap:.5rem;color:var(--ink3);font-size:.6rem;letter-spacing:2.4px;text-transform:uppercase;font-weight:800;animation:bob 2.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+.scroll-hint svg{width:20px;height:20px;stroke:var(--gold2);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+/* attention banner + strategy-call CTA + urgency badges (VSL funnel) */
+.eyebrow.attn{border-color:rgba(224,90,90,.4);background:rgba(224,90,90,.08);color:#f0a8a8}
+.eyebrow.attn .dot{background:#e05a5a;animation:pulseR 2.4s infinite}
+@keyframes pulseR{0%{box-shadow:0 0 0 0 rgba(224,90,90,.5)}70%{box-shadow:0 0 0 9px rgba(224,90,90,0)}100%{box-shadow:0 0 0 0 rgba(224,90,90,0)}}
+.call-cta{margin:.4rem 0 1.3rem}
+.call-cta h3{font-size:clamp(1.5rem,3.4vw,2.1rem);line-height:1.15;margin-bottom:.45rem}
+.call-cta p{color:var(--ink2);font-size:.96rem;max-width:540px;margin:0 auto;line-height:1.7}
+.urg-row{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin:0 0 1.6rem}
+.urg{display:inline-flex;align-items:center;gap:.5rem;padding:.62rem 1.2rem;border-radius:99px;font-size:.74rem;font-weight:700;letter-spacing:.4px}
+.urg.cal{border:1px solid var(--stroke2);background:rgba(255,255,255,.04);color:var(--ink2)}
+.urg.spots{border:1px solid rgba(224,90,90,.4);background:rgba(224,90,90,.08);color:#f0a8a8}
+
+/* ---------- marquee ---------- */
+.marquee{border-top:1px solid var(--stroke);border-bottom:1px solid var(--stroke);padding:1rem 0;background:rgba(255,255,255,.015);overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.m-track{display:flex;width:max-content;animation:mq 32s linear infinite}
+.marquee:hover .m-track{animation-play-state:paused}
+.m-g{display:flex;align-items:center}
+.m-g span{display:flex;align-items:center;gap:2.2rem;padding-right:2.2rem;font-size:.72rem;letter-spacing:2.4px;text-transform:uppercase;color:var(--ink2);white-space:nowrap;font-weight:700}
+.m-g i{color:var(--gold);font-style:normal;font-size:.6rem}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- 2. SURVEY ---------- */
+.survey-wrap{max-width:760px;margin:0 auto}
+.survey-card{padding:2.8rem 2.4rem;border-radius:28px;border:1px solid var(--stroke2);background:#fff;box-shadow:0 24px 60px -34px rgba(14,39,71,.3);position:relative;overflow:hidden}
+.survey-card::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 50% 0%,rgba(245,130,31,.1),transparent 65%);pointer-events:none}
+.sv-bar{height:6px;border-radius:99px;background:rgba(255,255,255,.07);overflow:hidden;margin-bottom:.7rem;position:relative}
+.sv-bar i{display:block;height:100%;width:20%;background:var(--ggrad);border-radius:99px;transition:width .45s cubic-bezier(.3,.7,.3,1)}
+.sv-meta{display:flex;justify-content:space-between;font-size:.6rem;letter-spacing:1.8px;text-transform:uppercase;color:var(--ink3);font-weight:800;margin-bottom:2rem;position:relative}
+.sv-step{display:none;animation:svIn .45s ease}
+.sv-step.active{display:block}
+@keyframes svIn{from{opacity:0;transform:translateX(18px)}}
+.sv-q{font-family:var(--ff-d);font-size:clamp(1.4rem,3vw,2rem);line-height:1.2;margin-bottom:.5rem;position:relative}
+.sv-hint{color:var(--ink2);font-size:.9rem;margin-bottom:1.7rem;position:relative}
+.sv-opts{display:grid;gap:.7rem;position:relative}
+.sv-opts.two{grid-template-columns:1fr 1fr}
+.sv-grouplabel{display:flex;align-items:center;gap:.8rem;margin:1.4rem 0 .7rem;font-size:.58rem;letter-spacing:1.9px;text-transform:uppercase;color:var(--ink3);font-weight:800}
+.sv-grouplabel::after{content:'';flex:1;height:1px;background:var(--stroke)}
+.sv-opt{display:flex;align-items:center;gap:.9rem;padding:1.05rem 1.3rem;border-radius:16px;border:1px solid var(--stroke2);background:rgba(255,255,255,.03);cursor:pointer;transition:.22s;text-align:left;font-size:.96rem;color:var(--ink);font-family:var(--ff-b)}
+.sv-opt:hover{border-color:var(--gstroke);background:rgba(245,130,31,.06);transform:translateY(-2px)}
+.sv-opt.sel{border-color:var(--gold);background:rgba(245,130,31,.12)}
+.sv-opt .bx{width:22px;height:22px;border-radius:7px;border:1.6px solid var(--stroke2);flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:.22s}
+.sv-opt.sel .bx{background:var(--ggrad);border-color:transparent}
+.sv-opt.sel .bx::after{content:'✓';font-size:.7rem;color:#fff;font-weight:900}
+.sv-opt .em{font-size:1.15rem;line-height:1}
+.sv-field{position:relative;margin-bottom:.6rem}
+.sv-field label{display:block;font-size:.58rem;letter-spacing:1.9px;text-transform:uppercase;color:var(--ink3);font-weight:800;margin-bottom:.45rem}
+.sv-field input,.sv-field select{width:100%;padding:.95rem 1.1rem;border-radius:14px;border:1px solid var(--stroke2);background:rgba(255,255,255,.04);color:var(--ink);font-family:var(--ff-b);font-size:.96rem;transition:.25s}
+.sv-field input:focus,.sv-field select:focus{outline:none;border-color:var(--gstroke);box-shadow:0 0 0 3px rgba(245,130,31,.12)}
+.sv-field select option{background:#fff;color:var(--ink)}
+.sv-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:1.8rem;position:relative}
+.sv-back{background:none;border:none;color:var(--ink3);font-family:var(--ff-b);font-size:.74rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;cursor:pointer;padding:.6rem;transition:.2s}
+.sv-back:hover{color:var(--ink)}
+.sv-back[disabled]{opacity:0;pointer-events:none}
+.sv-done{text-align:center;padding:1rem 0}
+.sv-done .ok-ic{width:62px;height:62px;margin:0 auto 1.2rem;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(52,201,138,.12);border:1px solid rgba(52,201,138,.45);color:var(--green);font-size:1.5rem}
+.sv-done h3{font-size:1.7rem;margin-bottom:.6rem}
+.sv-done p{color:var(--ink2);max-width:460px;margin:0 auto 1.6rem;font-size:.94rem;line-height:1.7}
+.sv-summary{display:inline-flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-bottom:1.6rem}
+.sv-summary span{padding:.45rem .9rem;border-radius:99px;border:1px solid var(--gstroke);background:rgba(245,130,31,.07);color:var(--gold2);font-size:.72rem;font-weight:700}
+
+/* ---------- 3. CALENDAR ---------- */
+.cal-band{padding:3rem 0 1.5rem}
+.count-card{display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap;padding:1.8rem 2.2rem;border-radius:24px;border:1px solid var(--stroke);background:var(--glass);position:relative;overflow:hidden;max-width:1000px;margin:0 auto}
+.count-card::before{content:'';position:absolute;inset:-40%;background:radial-gradient(circle at 18% 50%,rgba(245,130,31,.1),transparent 50%);pointer-events:none}
+.cl{position:relative}
+.cl .ce{font-size:.62rem;letter-spacing:3px;color:var(--gold2);text-transform:uppercase;font-weight:800}
+.cl .ct{font-family:var(--ff-d);font-size:1.45rem;margin-top:.2rem}
+.timer{display:flex;gap:.7rem;position:relative;flex-wrap:wrap;justify-content:center}
+.tb{min-width:70px;text-align:center;padding:.8rem .5rem;border-radius:16px;border:1px solid var(--gstroke);background:rgba(245,130,31,.06)}
+.tb b{display:block;font-family:var(--ff-d);font-size:1.8rem;font-weight:500;color:var(--gold2);font-variant-numeric:tabular-nums;line-height:1}
+.tb span{font-size:.54rem;letter-spacing:1.8px;text-transform:uppercase;color:var(--ink3);font-weight:800;margin-top:.35rem;display:block}
+.cal-embed{max-width:1000px;margin:2.4rem auto 0;border-radius:22px;overflow:hidden;border:1px solid var(--stroke2);background:#fff;box-shadow:0 20px 50px -28px rgba(14,39,71,.25);min-height:680px;position:relative}
+.calendly-inline-widget{min-width:320px;height:680px}
+.cal-fallback{text-align:center;padding:3rem 1.5rem}
+.cal-fallback .btn{margin-top:1rem}
+
+/* ---------- 4. TESTIMONIALS ---------- */
+.tm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.tm{padding:2rem 1.9rem;display:flex;flex-direction:column}
+.tm .stars{color:var(--gold2);font-size:.95rem;letter-spacing:2px;margin-bottom:1rem}
+.tm p{font-size:.95rem;color:var(--ink);line-height:1.7;flex:1;margin-bottom:1.3rem;font-family:var(--ff-d);font-style:italic}
+.tm .who{display:flex;align-items:center;gap:.8rem}
+.tm .av{width:42px;height:42px;border-radius:50%;background:var(--ggrad);display:flex;align-items:center;justify-content:center;font-family:var(--ff-d);color:#fff;font-weight:600;font-size:1rem;flex-shrink:0}
+.tm .nm{font-size:.86rem;font-weight:700;color:var(--ink)}
+.tm .rl{font-size:.7rem;color:var(--ink3)}
+.tm-note{text-align:center;color:var(--ink3);font-size:.82rem;font-style:italic;margin-top:1.8rem}
+/* whatsapp-style testimonials */
+.wa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;align-items:start}
+.wa{border-radius:18px;border:1px solid var(--stroke);background:#0b1322;overflow:hidden;box-shadow:0 18px 40px -22px rgba(0,0,0,.7);transition:transform .35s,border-color .35s}
+.wa:hover{transform:translateY(-4px);border-color:rgba(245,130,31,.28)}
+.wa-head{display:flex;align-items:center;gap:.7rem;padding:.65rem .85rem;background:#13203a;border-bottom:1px solid var(--stroke)}
+.wa-head .wa-av{width:34px;height:34px;border-radius:50%;background:var(--ggrad);display:flex;align-items:center;justify-content:center;font-family:var(--ff-d);color:#fff;font-weight:600;font-size:.85rem;flex-shrink:0}
+.wa-head .wa-id{flex:1;min-width:0}
+.wa-head .wa-nm{font-size:.85rem;font-weight:700;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wa-head .wa-st{font-size:.62rem;color:var(--green);font-weight:600}
+.wa-head .wa-ic{display:flex;gap:.7rem;color:var(--ink3);flex-shrink:0}
+.wa-head .wa-ic svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.8}
+.wa-body{padding:1rem .85rem 1.1rem;background:#0a1120;background-image:radial-gradient(rgba(255,255,255,.022) 1px,transparent 1px);background-size:18px 18px}
+.wa-bubble{position:relative;background:#1c2942;color:var(--ink);font-size:.9rem;line-height:1.55;padding:.7rem .85rem .55rem;border-radius:3px 13px 13px 13px;max-width:92%;box-shadow:0 1px 2px rgba(0,0,0,.3)}
+.wa-bubble+.wa-bubble{margin-top:.5rem}
+.wa-bubble .wa-tm{display:block;text-align:right;font-size:.58rem;color:var(--ink3);margin-top:.3rem}
+.wa-bubble .wa-tm i{color:var(--gold2);font-style:normal;margin-left:.25rem;letter-spacing:-1px}
+/* calendar qualification gate */
+.cal-gate{position:absolute;inset:0;z-index:5;display:flex;align-items:center;justify-content:center;padding:2rem;text-align:center;background:rgba(255,255,255,.82);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);transition:opacity .5s,visibility .5s}
+.cal-embed.unlocked .cal-gate{opacity:0;visibility:hidden;pointer-events:none}
+.cal-gate-inner{max-width:430px}
+.cal-gate-inner .un-ic{margin:0 auto 1rem}
+.cal-gate-inner h3{font-size:1.55rem;margin:.2rem 0 .6rem}
+.cal-gate-inner p{color:var(--ink2);font-size:.92rem;line-height:1.7;margin-bottom:1.4rem}
+
+/* ---------- bento / about ---------- */
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.b-intro{grid-column:1/3;padding:2.6rem}
+.b-scores{grid-column:3;grid-row:1/3;padding:2.2rem}
+.b-hour{padding:1.8rem 2rem}
+.b-intro h2{font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.14;margin:1.1rem 0 1.2rem}
+.b-intro p{color:var(--ink2);margin-bottom:1rem;line-height:1.85;font-size:.96rem}
+.b-intro strong{color:var(--ink)}
+.b-scores h4{font-size:1.22rem;margin-bottom:1rem}
+.score-row{display:flex;justify-content:space-between;padding:.7rem 0;border-bottom:1px solid var(--stroke);font-size:.92rem;color:var(--ink2)}
+.score-row:last-child{border:none}
+.score-row b{color:var(--gold2);font-variant-numeric:tabular-nums}
+.b-hour .hy{font-size:.6rem;letter-spacing:2.4px;color:var(--gold2);font-weight:800;text-transform:uppercase}
+.b-hour .hv{font-family:var(--ff-d);font-size:2.1rem;line-height:1.1;font-variant-numeric:tabular-nums;margin:.3rem 0 .1rem}
+.b-hour .hl{font-size:.66rem;color:var(--ink3);letter-spacing:1.4px;text-transform:uppercase;font-weight:700}
+.bento-note{text-align:center;font-style:italic;color:var(--ink3);font-size:.83rem;margin-top:1.6rem}
+
+/* ---------- booklets / resources ---------- */
+.glow-gold::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 50% 60% at 82% 8%,rgba(245,130,31,.08),transparent 60%);pointer-events:none}
+.books{display:grid;grid-template-columns:repeat(3,1fr);gap:2.2rem;max-width:880px;margin:0 auto 3.6rem;perspective:1600px}
+.bw{text-align:center}
+.book{position:relative;aspect-ratio:3/4.05;border-radius:6px 14px 14px 6px;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s;box-shadow:0 22px 50px -16px rgba(0,0,0,.75);overflow:hidden;background:linear-gradient(150deg,#13203c,#0a1020 65%);border:1px solid var(--stroke2);border-left:4px solid var(--gold)}
+.bw:hover .book{transform:rotateY(-12deg) translateY(-8px);box-shadow:0 34px 70px -18px rgba(0,0,0,.85),0 0 50px -10px rgba(245,130,31,.2)}
+.book img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2}
+.bcover{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:1.5rem 1.3rem;text-align:left;z-index:1}
+.bcover .bb{font-size:.54rem;letter-spacing:3px;color:var(--gold2);font-weight:800}
+.bcover .rule{width:34px;height:2px;background:var(--ggrad);margin:.7rem 0}
+.bcover h4{font-size:1.5rem;line-height:1.12}
+.bcover .bs{font-size:.56rem;letter-spacing:2px;color:var(--ink3);text-transform:uppercase;font-weight:700}
+.b-cat{font-family:var(--ff-d);font-style:italic;font-size:1.08rem;color:var(--gold2);margin-top:1.2rem}
+.b-sub{font-size:.58rem;letter-spacing:2.2px;text-transform:uppercase;color:var(--ink3);margin-top:.25rem;font-weight:700}
+.r-sum{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;padding-top:2.8rem;border-top:1px solid var(--stroke)}
+.r-i{text-align:center}
+.r-i svg{width:30px;height:30px;stroke:var(--gold2);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-bottom:.6rem}
+.r-i b{display:block;font-family:var(--ff-d);font-size:1.1rem;color:var(--gold2);font-weight:500}
+.r-i span{font-size:.78rem;color:var(--ink2)}
+.center-cta{text-align:center;margin-top:2.6rem}
+
+/* ---------- unlock + free resources ---------- */
+.un-card{max-width:680px;margin:0 auto;padding:2.6rem 2.2rem;text-align:center}
+.un-card.unlocked{border-color:rgba(52,201,138,.45)}
+.un-ic{width:56px;height:56px;margin:0 auto 1.2rem;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(245,130,31,.1);border:1px solid var(--gstroke)}
+.un-ic svg{width:24px;height:24px;stroke:var(--gold2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.un-card h2{font-size:1.7rem;margin-bottom:.7rem}
+.un-p{color:var(--ink2);font-size:.93rem;line-height:1.75;max-width:520px;margin:0 auto}
+.un-timer{display:flex;gap:.8rem;justify-content:center;margin:1.8rem 0 0}
+.ub{min-width:94px;padding:1rem .8rem;border-radius:16px;border:1px solid var(--stroke2);background:rgba(255,255,255,.03)}
+.ub b{font-family:var(--ff-d);font-size:2.2rem;color:var(--gold2);font-variant-numeric:tabular-nums;line-height:1;display:block;font-weight:500}
+.ub span{font-size:.56rem;letter-spacing:1.8px;text-transform:uppercase;color:var(--ink3);font-weight:800;display:block;margin-top:.35rem}
+.un-bar{height:7px;border-radius:99px;background:rgba(255,255,255,.06);overflow:hidden;max-width:440px;margin:1.5rem auto .6rem}
+.un-bar i{display:block;height:100%;width:0;background:var(--ggrad);border-radius:99px;transition:width 1s linear}
+.un-txt{font-size:.64rem;letter-spacing:1.7px;text-transform:uppercase;color:var(--ink3);font-weight:800}
+.un-tip{margin-top:1.5rem;font-size:.8rem;color:var(--ink3);font-style:italic}
+.un-success{display:none}
+.un-success .ok-ic{width:56px;height:56px;margin:0 auto 1.2rem;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(52,201,138,.12);border:1px solid rgba(52,201,138,.45);color:var(--green);font-size:1.3rem}
+.un-card.unlocked .un-success{display:block}
+.un-card.unlocked .un-pending{display:none}
+.fr-tabs{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap;margin:0 auto 2.6rem;padding:0 1rem}
+.fr-tab{padding:.62rem 1.3rem;border-radius:99px;border:1px solid var(--stroke2);background:rgba(255,255,255,.03);color:var(--ink2);font-family:var(--ff-b);font-size:.74rem;font-weight:700;letter-spacing:.8px;cursor:pointer;transition:.25s}
+.fr-tab:hover{border-color:var(--gstroke);color:var(--gold2)}
+.fr-tab.active{background:var(--ggrad);color:#fff;border-color:transparent}
+.fr-content-section{display:none}
+.fr-content-section.active{display:block}
+.fr-head{text-align:center;margin-bottom:2.4rem}
+.fr-head h2{font-size:1.9rem}
+.fr-head p{color:var(--ink2);max-width:560px;margin:.6rem auto 0;font-size:.92rem;line-height:1.75}
+.res-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.1rem;max-width:880px;margin:0 auto}
+.res{padding:1.7rem;display:flex;flex-direction:column}
+.thumb{width:56px;height:74px;border-radius:4px 7px 7px 4px;overflow:hidden;position:relative;border-left:3px solid var(--gold);box-shadow:0 8px 18px rgba(0,0,0,.45);margin-bottom:1rem;background:linear-gradient(150deg,#13203c,#0a1020)}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.thumb .tf{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--ff-d);color:var(--gold2);font-size:.76rem}
+.res h4{font-size:1.15rem;margin-bottom:.45rem;padding-right:3.4rem}
+.res p{font-size:.82rem;color:var(--ink2);flex:1;margin-bottom:1.2rem;line-height:1.65}
+.rtag{position:absolute;top:1.05rem;right:1.05rem;font-size:.52rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;padding:.32rem .65rem;border-radius:99px}
+.rtag.l{background:rgba(255,255,255,.07);color:var(--ink3);border:1px solid var(--stroke2)}
+.rtag.u{background:rgba(52,201,138,.15);color:var(--green);border:1px solid rgba(52,201,138,.4)}
+.dl{padding:.82rem 1.2rem;border-radius:12px;background:var(--ggrad);color:#fff;border:none;font-family:var(--ff-b);font-size:.66rem;font-weight:800;letter-spacing:1.7px;text-transform:uppercase;cursor:pointer;transition:.25s}
+.dl:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(245,130,31,.3)}
+.dl.locked{background:rgba(255,255,255,.05);color:var(--ink3);border:1px solid var(--stroke);cursor:not-allowed;box-shadow:none;transform:none}
+.res.locked .thumb{filter:grayscale(1);opacity:.5}
+.res.locked h4{color:var(--ink3)}
+.soon{max-width:560px;margin:0 auto;padding:2.8rem 2.2rem;text-align:center}
+.soon h4{font-size:1.35rem;margin:.9rem 0 .6rem}
+.soon p{color:var(--ink2);font-size:.88rem;line-height:1.75;margin-bottom:1.6rem}
+
+/* ---------- subjects accordion ---------- */
+.subj-acc{max-width:900px;margin:0 auto;display:grid;gap:.8rem}
+.subj-acc details{border:1px solid var(--stroke);border-radius:18px;background:var(--glass);overflow:hidden;transition:border-color .3s}
+.subj-acc details[open]{border-color:var(--gstroke)}
+.subj-acc summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.3rem 1.6rem;cursor:pointer}
+.subj-acc summary::-webkit-details-marker{display:none}
+.subj-acc .st{display:flex;align-items:center;gap:1rem}
+.subj-acc .st h4{font-size:1.25rem}
+.subj-acc .sc{font-size:.58rem;letter-spacing:1.6px;text-transform:uppercase;color:var(--gold2);font-weight:800;padding:.3rem .65rem;border-radius:99px;border:1px solid var(--gstroke);background:rgba(245,130,31,.07)}
+.subj-acc summary::after{content:'+';font-size:1.5rem;color:var(--gold2);font-weight:300;transition:transform .3s}
+.subj-acc details[open] summary::after{transform:rotate(45deg)}
+.subj-acc .sa{padding:0 1.6rem 1.6rem}
+.subj-acc .sa p{color:var(--ink2);font-size:.92rem;line-height:1.8;margin-bottom:1rem}
+.subj-acc .sa em{color:var(--gold2);font-style:italic}
+.subj-acc .sa strong{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.4rem}
+.chips span{padding:.45rem .9rem;border-radius:99px;border:1px solid var(--stroke2);background:rgba(255,255,255,.03);font-size:.76rem;color:var(--ink2)}
+
+/* ---------- programs / pitch / stats ---------- */
+.pitch{padding:4.5rem 0;text-align:center;position:relative;overflow:hidden}
+.pitch::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 50% 50%,rgba(245,130,31,.09),transparent 70%)}
+.pitch p{font-family:var(--ff-d);font-style:italic;font-size:clamp(1.4rem,3.2vw,2.2rem);line-height:1.42;max-width:880px;margin:0 auto;position:relative}
+.pitch strong{font-weight:500}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.stat{padding:2.3rem 1.2rem;text-align:center}
+.stat b{display:block;font-family:var(--ff-d);font-size:clamp(2.2rem,4vw,3rem);font-weight:480;line-height:1;font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:.7rem;font-size:.6rem;letter-spacing:2.2px;text-transform:uppercase;color:var(--ink3);font-weight:800}
+.progs{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:1rem;align-items:stretch}
+.prog{padding:2.6rem 2.1rem;display:flex;flex-direction:column}
+.prog.feat{border-color:rgba(245,130,31,.5);background:linear-gradient(180deg,rgba(245,130,31,.1),rgba(255,255,255,.02));box-shadow:0 30px 70px -30px rgba(245,130,31,.25);transform:translateY(-10px)}
+.prog.feat:hover{transform:translateY(-14px)}
+.feat-pill{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--ggrad);color:#fff;font-size:.56rem;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;padding:.42rem .95rem;border-radius:99px;white-space:nowrap}
+.prog h3{font-size:1.8rem}
+.prog .tt{font-size:.6rem;letter-spacing:2px;text-transform:uppercase;color:var(--gold2);font-weight:800;margin:.3rem 0 .9rem}
+.prog-price{display:flex;align-items:baseline;gap:.3rem;margin:.1rem 0 .15rem}
+.prog-price b{font-family:var(--ff-d);font-size:2.3rem;font-weight:500;color:var(--gold2);line-height:1;font-variant-numeric:tabular-nums}
+.prog-price b.sm{font-size:1.45rem}
+.prog-price span{font-size:.82rem;color:var(--ink3);font-weight:600}
+.prog-bill{font-size:.7rem;letter-spacing:.3px;color:var(--ink3);margin-bottom:1.3rem}
+.prog-secure{display:flex;align-items:center;justify-content:center;gap:.42rem;margin-top:.7rem;font-size:.62rem;letter-spacing:.4px;color:var(--ink3);font-weight:600}
+.prog-secure svg{width:11px;height:11px;stroke:var(--green);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.prog ul{list-style:none;flex:1;margin-bottom:1.8rem}
+.prog li{display:flex;gap:.7rem;align-items:flex-start;padding:.5rem 0;font-size:.86rem;color:var(--ink2);border-bottom:1px solid var(--stroke)}
+.prog li:last-child{border:none}
+.prog li::before{content:'✓';flex:0 0 auto;width:18px;height:18px;border-radius:50%;background:rgba(245,130,31,.14);color:var(--gold2);font-size:.58rem;display:flex;align-items:center;justify-content:center;margin-top:.2rem;border:1px solid var(--gstroke)}
+.prog li strong{color:var(--ink)}
+.progs-note{text-align:center;color:var(--ink3);max-width:680px;margin:2.6rem auto 0;line-height:1.75;font-size:.9rem}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:820px;margin:0 auto}
+.faq details{border:1px solid var(--stroke);border-radius:18px;background:var(--glass);margin-bottom:.8rem;overflow:hidden;transition:border-color .3s}
+.faq details[open]{border-color:var(--gstroke)}
+.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.3rem 1.6rem;cursor:pointer;font-family:var(--ff-d);font-size:1.15rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';font-size:1.5rem;color:var(--gold2);font-weight:300;transition:transform .3s;flex:0 0 auto;line-height:1}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .a{padding:0 1.6rem 1.5rem;color:var(--ink2);font-size:.92rem;line-height:1.8}
+
+/* ---------- final + footer ---------- */
+.final-card{text-align:center;padding:4.5rem 2rem;border-radius:32px;border:1px solid var(--stroke2);position:relative;overflow:hidden;background:#fff;box-shadow:0 30px 70px -38px rgba(14,39,71,.32)}
+.final-card::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 85% at 50% 0%,rgba(245,130,31,.16),transparent 60%)}
+.final-card>*{position:relative}
+.final-card h2{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;margin:1.2rem 0 1rem}
+.final-card>p{color:var(--ink2);max-width:600px;margin:0 auto 2.2rem;line-height:1.8}
+.final-meta{margin-top:2.4rem;font-size:.7rem;letter-spacing:2px;color:var(--ink3);text-transform:uppercase;font-weight:700}
+footer{border-top:1px solid var(--stroke);padding:4rem 0 2rem;position:relative}
+footer::before{content:'';position:absolute;top:-1px;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(245,130,31,.5),transparent)}
+.f-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:2.5rem;padding-bottom:2.4rem;border-bottom:1px solid var(--stroke);margin-bottom:1.6rem}
+.f-brand h4{font-size:1.3rem;letter-spacing:2px;color:var(--gold2);margin-bottom:.7rem}
+.f-brand p{font-size:.86rem;color:var(--ink2);max-width:320px;line-height:1.7}
+.f-col h5{font-family:var(--ff-b);font-size:.6rem;letter-spacing:2.2px;text-transform:uppercase;color:var(--gold2);margin-bottom:.9rem;font-weight:800}
+.f-col a{display:block;color:var(--ink2);text-decoration:none;font-size:.86rem;padding:.3rem 0;cursor:pointer;transition:color .25s}
+.f-col a:hover{color:var(--gold2)}
+.f-bot{display:flex;justify-content:space-between;font-size:.72rem;color:var(--ink3);flex-wrap:wrap;gap:.5rem}
+
+/* ---------- modal + toast (lead gate + consult) ---------- */
+.modal{position:fixed;inset:0;z-index:9100;display:none;align-items:flex-start;justify-content:center;padding:4rem 1.2rem 2rem;background:rgba(14,39,71,.42);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);overflow-y:auto}
+.modal.active{display:flex}
+.m-card{width:100%;max-width:520px;background:linear-gradient(180deg,#ffffff,#f4f7fc);border:1px solid var(--stroke2);border-radius:24px;padding:2.6rem 2.3rem;position:relative;box-shadow:0 30px 70px -25px rgba(14,39,71,.4);animation:mUp .4s cubic-bezier(.2,.7,.2,1)}
+@keyframes mUp{from{opacity:0;transform:translateY(26px) scale(.98)}}
+.m-x{position:absolute;top:1rem;right:1rem;width:36px;height:36px;border-radius:50%;border:1px solid var(--stroke2);background:rgba(255,255,255,.04);color:var(--ink2);font-size:1rem;cursor:pointer;transition:.25s;line-height:1}
+.m-x:hover{color:var(--ink);border-color:var(--gstroke)}
+.m-card h2{font-size:1.8rem;margin-bottom:.55rem;line-height:1.15}
+.m-p{color:var(--ink2);font-size:.9rem;margin-bottom:1.5rem;line-height:1.7}
+.m-eyebrow{font-size:.58rem;letter-spacing:2.4px;color:var(--gold2);text-transform:uppercase;font-weight:800;margin-bottom:.6rem}
+.fg{margin-bottom:1rem}
+.fg label{display:block;font-size:.58rem;letter-spacing:1.9px;text-transform:uppercase;color:var(--ink3);font-weight:800;margin-bottom:.4rem}
+.fg input,.fg select{width:100%;padding:.85rem 1rem;border-radius:12px;border:1px solid var(--stroke2);background:rgba(255,255,255,.04);color:var(--ink);font-family:var(--ff-b);font-size:.92rem;transition:.25s}
+.fg input:focus,.fg select:focus{outline:none;border-color:var(--gstroke);box-shadow:0 0 0 3px rgba(245,130,31,.12)}
+.fg select option{background:#fff;color:var(--ink)}
+.div-or{display:flex;align-items:center;gap:1rem;margin:1.2rem 0;color:var(--ink3);font-size:.58rem;letter-spacing:2px;font-weight:700}
+.div-or::before,.div-or::after{content:'';flex:1;height:1px;background:var(--stroke)}
+.file-tag{padding:.85rem 1rem;border-radius:12px;border:1px solid var(--gstroke);background:rgba(245,130,31,.06);margin-bottom:1.3rem}
+.file-tag small{display:block;font-size:.53rem;letter-spacing:1.9px;text-transform:uppercase;color:var(--ink3);font-weight:800;margin-bottom:.2rem}
+.file-tag b{font-size:.88rem}
+.chk{display:flex;gap:.6rem;align-items:flex-start;font-size:.78rem;color:var(--ink2);padding:.4rem 0 .9rem;cursor:pointer;line-height:1.5}
+.chk input{width:auto;margin-top:.2rem;accent-color:var(--gold)}
+.skip{display:block;text-align:center;margin-top:.95rem;font-size:.74rem;color:var(--ink3);text-decoration:underline;cursor:pointer}
+.skip:hover{color:var(--ink)}
+.toast{position:fixed;bottom:1.6rem;right:1.6rem;z-index:9300;max-width:360px;padding:1rem 1.3rem;border-radius:16px;border:1px solid var(--gstroke);background:rgba(255,255,255,.97);color:var(--ink);backdrop-filter:blur(14px);font-size:.84rem;line-height:1.55;box-shadow:0 18px 50px rgba(14,39,71,.22);transform:translateY(150%);opacity:0;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .45s}
+.toast.show{transform:none;opacity:1}
+.toast.ok{border-color:rgba(52,201,138,.5)}
+
+/* ---------- responsive ---------- */
+@media(max-width:920px){
+  .bento{grid-template-columns:1fr}.b-intro,.b-scores{grid-column:auto;grid-row:auto}
+  .tm-grid{grid-template-columns:1fr}.wa-grid{grid-template-columns:1fr}.progs{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}
+  .books{grid-template-columns:1fr;max-width:290px}.r-sum{grid-template-columns:repeat(2,1fr)}
+  .f-grid{grid-template-columns:1fr 1fr}.f-brand{grid-column:1/-1}
+  .count-card{flex-direction:column;text-align:center;justify-content:center}.prog.feat{transform:none}
+  .sv-opts.two{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+  .f-grid{grid-template-columns:1fr}.f-bot{flex-direction:column;text-align:center}
+  .hs{min-width:calc(50% - .5rem)}.tb{min-width:62px}.tb b{font-size:1.5rem}
+  .ub{min-width:76px}.ub b{font-size:1.8rem}.m-card{padding:2.1rem 1.5rem}
+  .toast{left:1rem;right:1rem;bottom:1rem;max-width:none}.res h4{padding-right:0;padding-top:1.4rem}
+  .survey-card{padding:2rem 1.4rem}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}.js [data-reveal]{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<nav id="nav">
+    <div class="nav-inner">
+        <div class="logo" onclick="scrollTo({top:0,behavior:'smooth'})">N.C <span>TUTORING</span></div>
+        <ul class="nav-links">
+            <li><a onclick="goTo('survey')">Get Started</a></li>
+            <li><a onclick="goTo('booking')">Book a Call</a></li>
+            <li><a onclick="goTo('booklets')">Results</a></li>
+            <li><a onclick="goTo('subjects')">Subjects</a></li>
+            <li><a onclick="goTo('resources')">Free Resources</a></li>
+            <li><a class="nav-cta" onclick="goTo('booking')">Book Consultation</a></li>
+        </ul>
+        <button class="burger" id="burger" aria-label="Menu" onclick="toggleMobile()"><i></i><i></i><i></i></button>
+    </div>
+</nav>
+
+<div class="m-menu" id="mMenu">
+    <a onclick="goTo('survey')">Get Started</a>
+    <a onclick="goTo('booking')">Book a Call</a>
+    <a onclick="goTo('booklets')">Results</a>
+    <a onclick="goTo('subjects')">Subjects</a>
+    <a onclick="goTo('resources')">Free Resources</a>
+    <div style="margin-top:1.8rem"><span class="btn btn-gold" onclick="closeMobile();goTo('booking')">Book Consultation</span></div>
+</div>
+
+<!-- ============ 1 · VIDEO FUNNEL ============ -->
+<section class="vhero" id="top">
+    <div class="aurora"><i class="a1"></i><i class="a2"></i></div>
+    <div class="vhero-grid"></div>
+    <div class="wrap vhero-c">
+        <span class="eyebrow attn"><span class="dot"></span>Parents of High-Achieving Schools</span>
+        <h1>We'll help your child get the study score that gets them into <em class="gt">Law, Medicine or Commerce</em> 🚀</h1>
+        <p class="vhero-sub">We're two medical students (99.80 and 99.85 ATARs) who help Year 10 to 12 students close gaps, build confidence, and get the scores their course requires.</p>
+
+        <div class="call-cta" data-reveal>
+            <h3>Book a free strategy call now</h3>
+            <p>Secure your spot for a free 20-minute VCE Strategy Call below to get started.</p>
+        </div>
+
+        <div class="urg-row" data-reveal>
+            <span class="urg cal">📅 Intake closes <b id="urgCloseLabel" style="margin-left:.3rem">Mon 27 Jul</b> · Term 3 Cohort</span>
+            <span class="urg spots">⏳ Only <b id="urgSpots" style="margin:0 .25rem">6</b> spots left</span>
+        </div>
+
+        <div class="vhero-ctas">
+            <a class="btn btn-gold btn-lg" onclick="goTo('survey')">Book My Free Strategy Call →</a>
+            <a class="btn btn-ghost btn-lg" onclick="goTo('resources')">See Free Resources</a>
+        </div>
+
+        <div class="vhero-stats">
+            <div class="hs"><b>99.80</b><span>ATAR · 2025</span></div>
+            <div class="hs"><b>Top 0.1%</b><span>VCE Cohort</span></div>
+            <div class="hs"><b>5 / 5</b><span>Subjects 45+</span></div>
+            <div class="hs"><b>22+</b><span>Booklets</span></div>
+        </div>
+
+        <div class="scroll-hint" onclick="goTo('survey')">
+            Tell me about your goals
+            <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+        </div>
+    </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="m-track" id="mTrack"></div></div>
+
+<!-- ============ 2 · SURVEY ============ -->
+<section class="sec" id="survey">
+    <div class="sec-head" data-reveal>
+        <span class="eyebrow">Step 1 · 30 Seconds</span>
+        <h2>Let's find <em class="gt">the right fit.</em></h2>
+        <p>Five quick questions so the call is actually about your child, not a generic pitch.</p>
+    </div>
+
+    <div class="survey-wrap" data-reveal>
+        <div class="survey-card">
+            <div class="sv-bar"><i id="svBar"></i></div>
+            <div class="sv-meta"><span id="svCount">Question 1 of 5</span><span>N.C Tutoring</span></div>
+
+            <!-- Q1 -->
+            <div class="sv-step active" data-step="1">
+                <div class="sv-q">Which subject needs the most attention?</div>
+                <div class="sv-hint">Pick the one that matters most right now. We can cover more on the call.</div>
+                <div class="sv-opts">
+                    <button class="sv-opt" data-key="subject" data-val="Biology"><span class="bx"></span><span class="em">🧬</span> VCE Biology 3/4</button>
+                    <button class="sv-opt" data-key="subject" data-val="English Language"><span class="bx"></span><span class="em">📝</span> VCE English Language 3/4</button>
+                    <button class="sv-opt" data-key="subject" data-val="English"><span class="bx"></span><span class="em">📖</span> VCE English 1/2 &amp; 3/4</button>
+                    <button class="sv-opt" data-key="subject" data-val="Maths Methods"><span class="bx"></span><span class="em">➗</span> VCE Maths Methods 1/2 &amp; 3/4</button>
+                    <button class="sv-opt" data-key="subject" data-val="Chemistry"><span class="bx"></span><span class="em">⚗️</span> VCE Chemistry 3/4</button>
+                    <button class="sv-opt" data-key="subject" data-val="Multiple / Not sure"><span class="bx"></span><span class="em">✨</span> Multiple subjects / not sure yet</button>
+                </div>
+                <div class="sv-grouplabel">Languages · contact us</div>
+                <div class="sv-opts two">
+                    <button class="sv-opt" data-key="subject" data-val="French"><span class="bx"></span><span class="em">🇫🇷</span> French 1/2 &amp; 3/4</button>
+                    <button class="sv-opt" data-key="subject" data-val="Italian"><span class="bx"></span><span class="em">🇮🇹</span> Italian 1/2 &amp; 3/4</button>
+                </div>
+            </div>
+
+            <!-- Q2 -->
+            <div class="sv-step" data-step="2">
+                <div class="sv-q">What year level?</div>
+                <div class="sv-hint">Earlier is better, but it's never too late to fix technique.</div>
+                <div class="sv-opts two">
+                    <button class="sv-opt" data-key="year" data-val="Year 10"><span class="bx"></span> Year 10</button>
+                    <button class="sv-opt" data-key="year" data-val="Year 11"><span class="bx"></span> Year 11</button>
+                    <button class="sv-opt" data-key="year" data-val="Year 12"><span class="bx"></span> Year 12</button>
+                    <button class="sv-opt" data-key="year" data-val="Parent enquiring"><span class="bx"></span> I'm a parent enquiring</button>
+                </div>
+            </div>
+
+            <!-- Q3 -->
+            <div class="sv-step" data-step="3">
+                <div class="sv-q">Where are the marks sitting right now?</div>
+                <div class="sv-hint">Honest is fine. This tells me where the biggest gains are.</div>
+                <div class="sv-opts">
+                    <button class="sv-opt" data-key="level" data-val="Below 25"><span class="bx"></span> Struggling and want to build confidence</button>
+                    <button class="sv-opt" data-key="level" data-val="25–35"><span class="bx"></span> Doing okay, want to push higher</button>
+                    <button class="sv-opt" data-key="level" data-val="35–40"><span class="bx"></span> Strong, chasing a top mark band</button>
+                    <button class="sv-opt" data-key="level" data-val="40+"><span class="bx"></span> Already high, chasing 45+</button>
+                </div>
+            </div>
+
+            <!-- Q4 -->
+            <div class="sv-step" data-step="4">
+                <div class="sv-q">What's the real goal?</div>
+                <div class="sv-hint">VCE is the gateway. What's it unlocking?</div>
+                <div class="sv-opts two">
+                    <button class="sv-opt" data-key="goal" data-val="Medicine / health"><span class="bx"></span> Medicine / health science</button>
+                    <button class="sv-opt" data-key="goal" data-val="Law / commerce"><span class="bx"></span> Law / commerce</button>
+                    <button class="sv-opt" data-key="goal" data-val="STEM / engineering"><span class="bx"></span> STEM / engineering</button>
+                    <button class="sv-opt" data-key="goal" data-val="Max ATAR / keep options open"><span class="bx"></span> Max ATAR, keep options open</button>
+                </div>
+            </div>
+
+            <!-- Q5 (availability qualifier) -->
+            <div class="sv-step" data-step="5">
+                <div class="sv-q">When are you looking to get started?</div>
+                <div class="sv-hint">Spots in the upcoming cohort are limited, so I prioritise families ready to begin now.</div>
+                <div class="sv-opts">
+                    <button class="sv-opt" data-key="availability" data-val="Ready to start now"><span class="bx"></span><span class="em">🚀</span> Ready to start right away</button>
+                    <button class="sv-opt" data-key="availability" data-val="Within 2 weeks"><span class="bx"></span><span class="em">📅</span> Within the next couple of weeks</button>
+                    <button class="sv-opt" data-key="availability" data-val="Just exploring" data-dq="1"><span class="bx"></span><span class="em">👀</span> Just exploring, not ready to commit yet</button>
+                    <button class="sv-opt" data-key="availability" data-val="Maybe next term / next year" data-dq="1"><span class="bx"></span><span class="em">🗓️</span> Maybe next term or next year</button>
+                </div>
+            </div>
+
+            <!-- Q6 (contact + opt-in) -->
+            <div class="sv-step" data-step="6">
+                <div class="sv-q">Where do I send the next step?</div>
+                <div class="sv-hint">I'll confirm a consultation time and send a tailored resource for your answers. No spam.</div>
+                <form id="surveyForm" onsubmit="submitSurvey(event)">
+                    <input type="hidden" name="fields[lead_source]" value="Funnel survey">
+                    <input type="hidden" name="fields[subjects]" id="svHidSubject">
+                    <input type="hidden" name="fields[year_level]" id="svHidYear">
+                    <input type="hidden" name="fields[current_level]" id="svHidLevel">
+                    <input type="hidden" name="fields[goal]" id="svHidGoal">
+                    <input type="hidden" name="fields[start_timeline]" id="svHidAvail">
+                    <input type="hidden" name="fields[qualified]" id="svHidQualified">
+                    <div class="sv-field"><label>First name</label><input type="text" name="fields[name]" required placeholder="Student or parent name"></div>
+                    <div class="sv-field"><label>Email</label><input type="email" name="fields[email]" required placeholder="you@example.com"></div>
+                    <div class="sv-field"><label>Mobile (so I can confirm the call)</label><input type="tel" name="fields[phone]" required placeholder="04xx xxx xxx"></div>
+                    <label class="chk" style="margin-bottom:.4rem"><input type="checkbox" name="subscribe" checked><span>Send me Noah's free weekly VCE study tips. Unsubscribe anytime.</span></label>
+                    <button type="submit" class="btn btn-gold btn-block btn-lg">See My Consultation Times →</button>
+                </form>
+            </div>
+
+            <!-- Done (qualified) -->
+            <div class="sv-step sv-done" data-step="done">
+                <div class="ok-ic">✓</div>
+                <h3>Great, you're matched.</h3>
+                <div class="sv-summary" id="svSummary"></div>
+                <p>Pick a time below for your free 20-minute consultation. We'll talk through exactly this and map the plan.</p>
+                <a class="btn btn-gold btn-lg" onclick="goTo('booking')">Choose My Time ↓</a>
+            </div>
+
+            <!-- Disqualified (not ready to start now) -->
+            <div class="sv-step sv-done" data-step="dq">
+                <div class="ok-ic" style="background:rgba(255,255,255,.05);border-color:var(--stroke2);color:var(--ink2)">⏳</div>
+                <h3>Thanks, let's keep in touch.</h3>
+                <p>The current cohort is reserved for families ready to start now, so it's not the right time to book a call just yet. I've saved your details and you'll get my free weekly VCE study tips in the meantime. When you're ready to begin, just come back and book. Your spot will be waiting.</p>
+                <div class="vhero-ctas" style="margin:0;justify-content:center">
+                    <a class="btn btn-gold btn-lg" onclick="goTo('resources')">Grab Free Resources</a>
+                    <a class="btn btn-ghost btn-lg" onclick="goTo('booklets')">See the Booklet System</a>
+                </div>
+            </div>
+
+            <div class="sv-nav" id="svNav">
+                <button class="sv-back" id="svBack" onclick="svPrev()" disabled>← Back</button>
+                <span style="font-size:.7rem;color:var(--ink3);align-self:center">Tap an option to continue</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ 3 · BOOKING / CALENDAR ============ -->
+<section class="sec-sm" id="booking">
+    <div class="sec-head" data-reveal>
+        <span class="eyebrow">Step 2 · Book Your Call</span>
+        <h2>Pick a time that <em class="gt">suits you.</em></h2>
+        <p>A free, no-pressure 20-minute consultation. We'll discuss where your child stands, the goal, and whether N.C Tutoring is the right fit.</p>
+    </div>
+
+    <div class="cal-band"><div class="wrap">
+        <div class="count-card" data-reveal>
+            <div class="cl"><div class="ce" id="cdEyebrow">VCE 2026 · Term 3 begins</div><div class="ct" id="termDateLabel">Monday 27 July 2026</div></div>
+            <div class="timer"><div class="tb"><b id="cdDays">--</b><span>Days</span></div><div class="tb"><b id="cdHours">--</b><span>Hours</span></div><div class="tb"><b id="cdMins">--</b><span>Mins</span></div><div class="tb"><b id="cdSecs">--</b><span>Secs</span></div></div>
+        </div>
+    </div></div>
+
+    <div class="wrap">
+        <div class="cal-embed" data-reveal>
+            <!-- Calendly inline embed (loads on view). Fallback button if it can't load. -->
+            <div class="calendly-inline-widget" data-url="https://calendly.com/admin-nc-tutoring/30min?hide_gdpr_banner=1&background_color=0a0f1c&text_color=edf1f9&primary_color=d4af37" id="calInline"></div>
+            <noscript><div class="cal-fallback"><p>Enable JavaScript to see open times, or <a href="https://calendly.com/admin-nc-tutoring/30min" target="_blank">open the calendar directly &rarr;</a></p></div></noscript>
+            <div class="cal-gate" id="calGate">
+                <div class="cal-gate-inner">
+                    <div class="un-ic"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11 V7 a4 4 0 0 1 8 0 v4"/></svg></div>
+                    <h3>One quick step first</h3>
+                    <p>The booking calendar opens once you finish the 30-second form above, so the call is about your child specifically rather than a generic pitch.</p>
+                    <a class="btn btn-gold btn-lg" onclick="goTo('survey')">Complete the Quick Form →</a>
+                </div>
+            </div>
+        </div>
+        <div class="center-cta"><a class="btn btn-ghost" onclick="openConsult()">Prefer to send a message instead?</a></div>
+    </div>
+</section>
+
+<section class="pitch"><div class="wrap">
+    <p data-reveal>The difference between getting into the degree you love and the one you settle for <strong class="gt">is often thinner than people think.</strong> N.C Tutoring exists to make sure your child lands on the right side of that line.</p>
+</div></section>
+
+<!-- ============ 5 · ABOUT + STATS + STUDY HOURS ============ -->
+<section class="sec" id="about"><div class="wrap">
+    <div class="sec-head" data-reveal style="margin-bottom:2.5rem">
+        <span class="eyebrow">Meet the Founders</span>
+        <h2>Two medical students who've <em class="gt">been exactly where your child is.</em></h2>
+        <p>N.C Tutoring is run by Noah and Gevin, a 99.80 and a 99.85 ATAR, both now studying Medicine. We finished Year 12 recently, and we teach the same methods we used ourselves.</p>
+    </div>
+    <div class="bento">
+        <div class="card b-intro" data-reveal>
+            <span class="eyebrow">Co-Founder · Noah Chehata</span>
+            <h2>Top 0.1%, and now <em class="gt">teaching it.</em></h2>
+            <p>I finished Year 12 in 2025 with a 99.80 ATAR (top 0.1% nationally), with five subject scores above 45. I now run N.C Tutoring while starting Medicine at Bond University.</p>
+            <p>N.C Tutoring isn't generic tutoring. It's the exact playbook I used to reach the top of the state, packaged into <strong>proprietary booklets, a five-step methodology, and one-on-one mentorship</strong> delivered the way I wish it had been delivered to me.</p>
+            <p>I don't just re-teach what the school covered. I teach how VCAA <em class="gt">assesses</em> content, how to recognise the traps, and how to perform under exam conditions when it counts.</p>
+        </div>
+        <div class="card b-scores" data-reveal style="--d:.1s">
+            <h4>Study Scores · VCE 2025</h4>
+            <div class="score-row"><span>Biology</span><b>49 Raw</b></div>
+            <div class="score-row"><span>English Language <small style="color:var(--ink3)">(Rank 1)</small></span><b>49 Raw</b></div>
+            <div class="score-row"><span>French</span><b>49 Scaled</b></div>
+            <div class="score-row"><span>Chemistry</span><b>48 Scaled</b></div>
+            <div class="score-row"><span>Italian</span><b>46 Scaled</b></div>
+        </div>
+        <div class="card b-hour" data-reveal style="--d:.15s"><div class="hy">Year 11 · 2024</div><div class="hv" data-count="1005" data-suf=" hrs">0</div><div class="hl">Focused study · tracked</div></div>
+        <div class="card b-hour" data-reveal style="--d:.2s"><div class="hy">Year 12 · 2025</div><div class="hv" data-count="1278" data-suf=" hrs">0</div><div class="hl">Focused study · tracked</div></div>
+    </div>
+    <p class="bento-note" data-reveal>Measured via Forest app. Nothing I teach is theoretical. It's what actually got put in.</p>
+
+    <div class="bento" style="margin-top:1.4rem">
+        <div class="card b-intro" data-reveal>
+            <span class="eyebrow">Co-Founder · Gevin Kankanamalage</span>
+            <h2>ATAR 99.85, <em class="gt">and a Monash Medicine student.</em></h2>
+            <p>I'm a Monash Medicine student and Scotch College graduate. Through school I became fascinated not just by content, but by <strong>how top students think, problem-solve and perform under pressure</strong>, in exams and in interviews.</p>
+            <p>I was ranked <strong>1st in English at Scotch for four consecutive years</strong>, finished on a 99.85 ATAR, and hold Medicine offers from both Monash and UNSW. Alongside VCE English and Maths Methods, I run <strong>specialised interview coaching</strong> for students applying to Medicine and other competitive programs.</p>
+            <p>My approach is mastery-first: consolidate the fundamentals, then layer the strategies, mindset and exam-readiness that turn a strong student into a <em class="gt">top-band</em> one.</p>
+        </div>
+        <div class="card b-scores" data-reveal style="--d:.1s">
+            <h4>Study Scores · VCE</h4>
+            <div class="score-row"><span>English <small style="color:var(--ink3)">(Rank 1 ×4 yrs)</small></span><b>48 Raw</b></div>
+            <div class="score-row"><span>Maths Methods</span><b>44 Raw</b></div>
+            <div class="score-row"><span>Maths Methods</span><b>48.4 Scaled</b></div>
+            <div class="score-row"><span>ATAR</span><b>99.85</b></div>
+        </div>
+        <div class="card b-hour" data-reveal style="--d:.15s"><div class="hy">Medicine Offers</div><div class="hv">×2</div><div class="hl">Monash (current) + UNSW</div></div>
+        <div class="card b-hour" data-reveal style="--d:.2s"><div class="hy">Writing Awards</div><div class="hv">×2</div><div class="hl">Young Aust. Writer '23 · Boroondara '22</div></div>
+    </div>
+    <p class="bento-note" data-reveal>Also teaches VCE English &amp; Maths Methods (Units 1–4), high-school English &amp; Maths, and interview prep for Medicine applicants.</p>
+</div></section>
+
+<section class="sec-sm"><div class="wrap">
+    <div class="stats">
+        <div class="card stat" data-reveal><b class="gt" data-count="99.80" data-dec="2">0</b><span>ATAR · Top 0.1%</span></div>
+        <div class="card stat" data-reveal style="--d:.08s"><b class="gt">5 / 5</b><span>Subjects 45+</span></div>
+        <div class="card stat" data-reveal style="--d:.16s"><b class="gt" data-count="22" data-suf="+">0</b><span>Booklets</span></div>
+        <div class="card stat" data-reveal style="--d:.24s"><b class="gt" data-count="2283">0</b><span>Study Hours Tracked</span></div>
+    </div>
+</div></section>
+
+<!-- ============ 6 · BOOKLET PREVIEW ============ -->
+<section class="sec glow-gold" id="booklets"><div class="wrap">
+    <div class="sec-head" data-reveal>
+        <span class="eyebrow">Proprietary Resources</span>
+        <h2>Twenty-two booklets. <em class="gt">Written to get you into the degree you actually want.</em></h2>
+        <p>Every student gets our full library of booklets, written around the way VCAA actually assesses each subject. They're not summaries or photocopies. We wrote them ourselves, from scratch.</p>
+    </div>
+    <div class="books">
+        <div class="bw" data-reveal>
+            <div class="book"><div class="bcover"><div><div class="bb">N.C TUTORING</div><div class="rule"></div><h4>Core<br>Booklet</h4></div><div class="bs">Biology · Units 3&amp;4</div></div><img src="Images/booklet-core-biology.jpg" alt="Core Biology booklet cover" onerror="this.style.display='none'"></div>
+            <div class="b-cat">Core Booklet</div><div class="b-sub">Learn &amp; Understand</div>
+        </div>
+        <div class="bw" data-reveal style="--d:.1s">
+            <div class="book"><div class="bcover"><div><div class="bb">N.C TUTORING</div><div class="rule"></div><h4>Memory<br>Mastery</h4></div><div class="bs">Model Answers · Recall</div></div><img src="Images/booklet-memory-mastery.jpg" alt="Memory Mastery booklet cover" onerror="this.style.display='none'"></div>
+            <div class="b-cat">Memory Mastery</div><div class="b-sub">Memorise &amp; Retain</div>
+        </div>
+        <div class="bw" data-reveal style="--d:.2s">
+            <div class="book"><div class="bcover"><div><div class="bb">N.C TUTORING</div><div class="rule"></div><h4>Question<br>Booklet</h4></div><div class="bs">VCAA · Worked Solutions</div></div><img src="Images/booklet-question-booklet.jpg" alt="Question Booklet cover" onerror="this.style.display='none'"></div>
+            <div class="b-cat">Question Booklet</div><div class="b-sub">Apply &amp; Perform</div>
+        </div>
+    </div>
+    <div class="r-sum" data-reveal>
+        <div class="r-i"><svg viewBox="0 0 24 24"><path d="M5 3 L15 3 L19 7 L19 21 L5 21 Z"/><path d="M15 3 L15 7 L19 7"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="13" y2="16"/></svg><b>22+ Booklets</b><span>Every subject, every AOS, fully written out</span></div>
+        <div class="r-i"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12 L11 15 L16 9"/></svg><b>600+ Questions</b><span>All VCAA-style, all worked through</span></div>
+        <div class="r-i"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="13" y="4" width="8" height="16" rx="1.5"/><line x1="5.5" y1="8" x2="8.5" y2="8"/><line x1="15.5" y1="8" x2="18.5" y2="8"/></svg><b>Memory Mastery</b><span>Model answers + key content to memorise</span></div>
+        <div class="r-i"><svg viewBox="0 0 24 24"><path d="M12 2 L20 7 L20 17 L12 22 L4 17 L4 7 Z"/><path d="M12 2 L12 22"/><path d="M4 7 L20 17"/><path d="M20 7 L4 17"/></svg><b>Exam Blueprint</b><span>Every past VCAA exam dissected by topic</span></div>
+    </div>
+    <div class="center-cta" data-reveal><a class="btn btn-gold" onclick="goTo('resources')">Browse Free Sample Booklets →</a></div>
+</div></section>
+
+<!-- ============ 6b · SUBJECTS (accordion, vertical) ============ -->
+<section class="sec" id="subjects"><div class="wrap">
+    <div class="sec-head" data-reveal>
+        <span class="eyebrow">Subjects</span>
+        <h2>Core specialties. <em class="gt">More by enquiry.</em></h2>
+        <p>Between us we cover Biology, English Language, English, Maths Methods and Chemistry with full booklet libraries. For French, Italian or Medicine interview prep, contact us directly.</p>
+    </div>
+    <div class="subj-acc" data-reveal>
+        <details open>
+            <summary><span class="st"><h4>Biology 3/4</h4><span class="sc">Noah · 49 Raw</span></span></summary>
+            <div class="sa">
+                <p>Biology at VCE is deceptively broad, and rote memorisation tends to plateau around the mid-30s. We teach <strong>conceptual depth</strong>: why a process works, how VCAA writes its questions, and how to structure responses that hit every criterion. Largest booklet series in the library.</p>
+                <div class="chips" id="chips-bio"></div>
+            </div>
+        </details>
+        <details>
+            <summary><span class="st"><h4>English Language 3/4</h4><span class="sc">Noah · 49 Raw</span></span></summary>
+            <div class="sa">
+                <p>EngLang rewards <strong>precision of terminology</strong> over breadth. A metalanguage-first approach drills phonology, morphology, syntax, discourse, semantics and pragmatics, applied to real texts under timed conditions, plus an essay framework aimed at the top two bands.</p>
+                <div class="chips" id="chips-eng"></div>
+            </div>
+        </details>
+        <details>
+            <summary><span class="st"><h4>English 1/2 &amp; 3/4</h4><span class="sc">Gevin · 48 Raw, Rank 1</span></span></summary>
+            <div class="sa">
+                <p>Ranked 1st in English at Scotch for four straight years. The focus is <strong>argument construction, textual analysis and a repeatable essay framework</strong>, built around how assessors actually allocate marks so every paragraph earns its place.</p>
+                <div class="chips" id="chips-eng12"></div>
+            </div>
+        </details>
+        <details>
+            <summary><span class="st"><h4>Maths Methods 1/2 &amp; 3/4</h4><span class="sc">Gevin · 48.4 Scaled</span></span></summary>
+            <div class="sa">
+                <p>Methods is won on <strong>technique and exam fluency</strong>, not just content. We drill the question types VCAA reuses every year, CAS efficiency, and and the working that secures method marks even when the final answer slips.</p>
+                <div class="chips" id="chips-meth"></div>
+            </div>
+        </details>
+        <details>
+            <summary><span class="st"><h4>Chemistry 3/4</h4><span class="sc">Ad-Hoc · 48 Scaled</span></span></summary>
+            <div class="sa">
+                <p>Taught through <strong>conceptual models first, calculations second</strong>. Every equilibrium, redox half-equation and organic mechanism becomes a framework you can apply to any question, with a heavy focus on units, sig figs and dimensional reasoning.</p>
+                <div class="chips" id="chips-chem"></div>
+            </div>
+        </details>
+        <details>
+            <summary><span class="st"><h4>French 1/2 &amp; 3/4</h4><span class="sc">Contact Us · 49 Scaled</span></span></summary>
+            <div class="sa">
+                <p>A <strong>text-type-first</strong> approach: each writing SAC has its own structure, register and phrase kit. Grammar is taught as "WOW structures" that lift your writing, each with nine ready-made sentences to use. DELF B1/B2 prep available.</p>
+                <div class="chips" id="chips-fr"></div>
+            </div>
+        </details>
+        <details>
+            <summary><span class="st"><h4>Italian 1/2 &amp; 3/4</h4><span class="sc">Contact Us · 46 Scaled</span></span></summary>
+            <div class="sa">
+                <p>Structurally identical to French, adapted for Italian grammar and conventions. Text-type-specific phrase banks, an idiom and proverb library, and pre-made WOW grammar sentences. CILS B1 prep available.</p>
+                <div class="chips" id="chips-ita"></div>
+            </div>
+        </details>
+    </div>
+</div></section>
+
+<!-- ============ 7 · PROGRAMS ============ -->
+<section class="sec" id="programs"><div class="wrap">
+    <div class="sec-head" data-reveal>
+        <span class="eyebrow">Programs</span>
+        <h2>Three levels of engagement. <em class="gt">One standard.</em></h2>
+        <p>Every program delivers the same calibre of teaching and the same proprietary material. Intensity scales with how far you want to go.</p>
+    </div>
+    <div class="progs">
+        <div class="card prog" data-reveal>
+            <h3>Focused</h3><div class="tt">Silver Package · 5 weeks</div>
+            <div class="prog-price"><b>$120</b><span>/ week</span></div>
+            <div class="prog-bill">Billed $600 every 5 weeks · cancel anytime</div>
+            <ul>
+                <li><span><strong>1.5 hours per week</strong> (7.5 hours over 5 weeks)</span></li>
+                <li><span>Weekly 1-on-1 sessions</span></li>
+                <li><span>Full access to booklet library</span></li>
+                <li><span>Core exam strategies</span></li>
+                <li><span>Homework assignments &amp; feedback</span></li>
+            </ul>
+            <button class="btn btn-ghost btn-block prog-cta" data-plan="silver">Enquire</button>
+        </div>
+        <div class="card prog feat" data-reveal style="--d:.1s">
+            <span class="feat-pill">Most Popular</span>
+            <h3>Comprehensive</h3><div class="tt">Gold Package · 5 weeks</div>
+            <div class="prog-price"><b>$160</b><span>/ week</span></div>
+            <div class="prog-bill">Billed $800 every 5 weeks · cancel anytime</div>
+            <ul>
+                <li><span><strong>2.5 hours per week</strong> (12.5 hours over 5 weeks)</span></li>
+                <li><span><strong>24/7 messaging support</strong> with tutor</span></li>
+                <li><span>Comprehensive content coverage</span></li>
+                <li><span><strong>Exam Question Breakdown</strong> sessions</span></li>
+                <li><span><strong>Custom SAC preparation</strong> materials</span></li>
+                <li><span>Full booklet library + Memory Mastery</span></li>
+            </ul>
+            <button class="btn btn-gold btn-block prog-cta" data-plan="gold">Enquire</button>
+        </div>
+        <div class="card prog" data-reveal style="--d:.2s">
+            <h3>Flexible</h3><div class="tt">Ad-Hoc Sessions</div>
+            <div class="prog-price"><b class="sm">Contact for info</b></div>
+            <div class="prog-bill">Per-session rates · no subscription</div>
+            <ul>
+                <li><span>Flexible scheduling</span></li>
+                <li><span>Targeted topic support</span></li>
+                <li><span>No long-term commitment</span></li>
+                <li><span>Pre-SAC &amp; pre-exam intensives</span></li>
+                <li><span><strong>Chemistry, French &amp; Italian</strong> via this program</span></li>
+            </ul>
+            <button class="btn btn-ghost btn-block" onclick="openConsult()">Contact for Info</button>
+        </div>
+    </div>
+    <p class="progs-note" data-reveal>A free 20-minute consultation is available before any commitment. We'll discuss your child's current position, their goals after VCE, and which program is the right fit.</p>
+</div></section>
+
+<!-- ============ 8 · FREE RESOURCES (5-min unlock) ============ -->
+<section class="sec" id="resources"><div class="wrap">
+    <div class="sec-head" data-reveal>
+        <span class="eyebrow">Free Resources</span>
+        <h2>A taste of <em class="gt">the N.C Tutoring library.</em></h2>
+        <p>Free Biology sample booklets. Browse the site for five minutes and the sample library unlocks for free download.</p>
+    </div>
+
+    <div class="card un-card" id="unlockCard" data-reveal>
+        <div class="un-pending">
+            <div class="un-ic"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11 V7 a4 4 0 0 1 8 0 v4"/></svg></div>
+            <h2>Sample Booklets · Unlocking Soon</h2>
+            <p class="un-p">The Biology sample library (Core Booklet and Memory Mastery excerpts) unlocks automatically after five minutes browsing the site.</p>
+            <div class="un-timer"><div class="ub"><b id="utMins">05</b><span>Minutes</span></div><div class="ub"><b id="utSecs">00</b><span>Seconds</span></div></div>
+            <div class="un-bar"><i id="unlockProgressBar"></i></div>
+            <div class="un-txt" id="unlockProgressText">0% · keep exploring</div>
+            <p class="un-tip">Tip: explore the subjects, booklet system and methodology while you wait. Closing the tab pauses the timer.</p>
+        </div>
+        <div class="un-success">
+            <div class="ok-ic">✓</div>
+            <h2 style="color:var(--green)">Library Unlocked</h2>
+            <p class="un-p">You've earned access to the N.C Tutoring free sample library. All download buttons below are now active. If you find them useful, book a free consultation to talk about the full program.</p>
+            <div class="center-cta" style="margin-top:1.6rem"><a class="btn btn-gold" onclick="goTo('booking')">Book Free Consultation</a></div>
+        </div>
+    </div>
+
+    <div class="fr-tabs" style="margin-top:3rem">
+        <button class="fr-tab active" data-subject="biology">Biology</button>
+    </div>
+
+    <div class="fr-content-section active" id="fr-biology">
+        <div class="fr-head"><h2>VCE <em class="gt">Biology</em> 3/4 Free Samples</h2><p>Sample chapters from the 22-booklet Biology library. Includes Core Booklet and Memory Mastery excerpts on Cell Fundamentals.</p></div>
+        <div class="res-grid">
+            <div class="card res locked">
+                <span class="rtag l">Locked</span>
+                <div class="thumb"><div class="tf">N.C</div><img src="Images/booklet-core-biology.jpg" alt="Core Biology booklet thumbnail" onerror="this.style.display='none'"></div>
+                <h4>Core Biology 3/4 · Booklet 1</h4>
+                <p>Summary of Unit 1/2 · Cells as the basic structural feature, structure &amp; function of the plasma membrane, transport mechanisms (osmosis, facilitated diffusion, active transport).</p>
+                <button class="dl locked" data-file="https://drive.google.com/file/d/1A1ZArrJ445k3RFFfpbWHYr4giM80VldO/view?usp=sharing">Download PDF</button>
+            </div>
+            <div class="card res locked">
+                <span class="rtag l">Locked</span>
+                <div class="thumb"><div class="tf">N.C</div><img src="Images/booklet-memory-mastery.jpg" alt="Memory Mastery booklet thumbnail" onerror="this.style.display='none'"></div>
+                <h4>Memory Mastery · Booklet 1</h4>
+                <p>Mastery checklist + study design points for prokaryotic vs eukaryotic distinctions, organelle specialisation, fluid mosaic model, and common exam traps.</p>
+                <button class="dl locked" data-file="https://drive.google.com/file/d/14mHM3QLbWu5PP1DnAqeaoMGztVq61IPY/view?usp=sharing">Download PDF</button>
+            </div>
+        </div>
+    </div>
+</div></section>
+
+<!-- ============ 9 · FAQ ============ -->
+<section class="sec-sm"><div class="wrap">
+    <div class="sec-head" data-reveal><span class="eyebrow">Frequently Asked</span><h2>Honest answers. <em class="gt">No pressure.</em></h2></div>
+    <div class="faq" data-reveal>
+        <details><summary>How is N.C Tutoring different from other tutoring?</summary><div class="a">Most tutoring repeats classroom teaching at a smaller scale. We focus on how VCAA marks, SAC-specific strategy, and the techniques that close the gap between where a student is now and where they need to be. The booklets, Memory Mastery, and exam-breakdown materials are all our own.</div></details>
+        <details><summary>My child is already doing well. Do they really need a tutor?</summary><div class="a">Doing well and doing <em>elite</em> are different categories. A student performing solidly but who hasn't broken through usually isn't failing. They've plateaued on a weakness in technique, not content. Identifying and closing that gap is exactly what N.C Tutoring is built to do.</div></details>
+        <details><summary>Do the top students really use tutors?</summary><div class="a">Almost all of them, and nobody talks about it. At schools like Scotch and Lauriston, tutoring is treated like a private arrangement. It isn't announced or posted about, which is why families without one assume the top students are simply gifted. The reality is your child isn't competing against their classmates. They're competing against their classmates plus their tutors.</div></details>
+        <details><summary>Isn't tutoring for students who are struggling?</summary><div class="a">At the elite level, tutoring isn't remediation. It's optimisation. Nobody looks at a professional tennis player and assumes the coach means they're not very good. The coach is part of what makes them elite. The same logic applies to the top of the VCE. Students who work with us aren't getting help because they're behind. They're getting an edge because they're strategic.</div></details>
+        <details><summary>We already pay significant school fees. Why add tutoring?</summary><div class="a">By Year 12, most private school families have invested well over $150,000 in their child's education. For the specific purpose of university entry, all of it crystallises into a single number on ATAR day. Targeted, exam-focused support in the final stretch is how you protect that investment, not an extra on top of it.</div></details>
+        <details><summary>Is this in-person or online?</summary><div class="a">Both. Online sessions run on Zoom with a shared whiteboard and are recorded for the student. In-person sessions are available across Melbourne by arrangement.</div></details>
+        <details><summary>What does the 24/7 messaging support actually look like?</summary><div class="a">Comprehensive-tier students get my direct contact. If something comes up at 10pm before a SAC, whether it's an unclear question, a past-paper problem or a panic about timing, you message and usually get a response within the hour.</div></details>
+        <details><summary>What if we start and it's not the right fit?</summary><div class="a">Any remaining sessions in a block are refunded, no questions asked. This only works if it works for your child.</div></details>
+    </div>
+</div></section>
+
+<!-- ============ 10 · FINAL CTA ============ -->
+<section class="sec-sm" id="contact"><div class="wrap">
+    <div class="final-card" data-reveal>
+        <span class="eyebrow">Next Step</span>
+        <h2>Ready to see <em class="gt">what structured looks like?</em></h2>
+        <p>Book a free 20-minute consultation. We'll discuss your child's current standing, where they want to end up, and whether N.C Tutoring is the right fit. No pressure, no sales pitch, just an honest conversation.</p>
+        <div class="vhero-ctas" style="margin:0;justify-content:center">
+            <a class="btn btn-gold btn-lg" onclick="goTo('booking')">Book Free Consultation</a>
+            <a class="btn btn-ghost btn-lg" onclick="goTo('resources')">Free Resources</a>
+        </div>
+        <p class="final-meta">N.C Tutoring · Melbourne · admin@nc-tutoring.com</p>
+    </div>
+</div></section>
+
+<footer><div class="wrap">
+    <div class="f-grid">
+        <div class="f-brand"><h4>N.C TUTORING</h4><p>VCE tutoring focused on getting students into the course they want. Structured, exam-focused, all original material. Run by Noah Chehata &amp; Gevin Kankanamalage, two medical students.</p></div>
+        <div class="f-col"><h5>Navigate</h5><a onclick="goTo('survey')">Get Started</a><a onclick="goTo('booking')">Book a Call</a><a onclick="goTo('booklets')">Results</a><a onclick="goTo('resources')">Free Resources</a></div>
+        <div class="f-col"><h5>Contact</h5><a onclick="openConsult()">Send a Message</a><a href="mailto:admin@nc-tutoring.com">Email</a><a href="tel:0403594809">0403 594 809</a></div>
+    </div>
+    <div class="f-bot"><div>© 2026 N.C Tutoring. All rights reserved.</div><div>Melbourne, Victoria</div></div>
+</div></footer>
+
+<!-- LEAD MODAL (email-gated downloads) -->
+<div class="modal" id="leadModal">
+    <div class="m-card">
+        <button class="m-x" onclick="closeEmailGate()" aria-label="Close">×</button>
+        <div class="m-eyebrow">Free Booklet · No Cost</div>
+        <h2>One email. <em class="gt">Full library.</em></h2>
+        <p class="m-p">Enter your email and the booklet downloads instantly. Future booklets won't ask again on this device.</p>
+        <div class="file-tag"><small>Downloading</small><b id="leadFileName">·</b></div>
+        <form onsubmit="submitLeadForm(event)">
+            <input type="hidden" name="booklet" id="leadHiddenFile" value="">
+            <input type="hidden" name="download_url" id="leadHiddenUrl" value="">
+            <div class="fg"><label for="leadName">Name (optional)</label><input type="text" name="fields[name]" id="leadName" placeholder="First name"></div>
+            <div class="fg"><label for="leadEmail">Email</label><input type="email" name="fields[email]" id="leadEmail" required placeholder="you@example.com"></div>
+            <label class="chk"><input type="checkbox" name="subscribe" checked><span>Send me Noah's free weekly VCE study tips. Unsubscribe anytime.</span></label>
+            <button type="submit" class="btn btn-gold btn-block">Get the booklet →</button>
+            <span class="skip" onclick="closeEmailGate()">Maybe later</span>
+        </form>
+    </div>
+</div>
+
+<!-- CONSULT MODAL (message alternative) -->
+<div class="modal" id="consultModal">
+    <div class="m-card">
+        <button class="m-x" onclick="closeConsult()" aria-label="Close">×</button>
+        <h2>Send a message instead</h2>
+        <p class="m-p">Prefer not to book online? Fill this in and I'll be in touch within 24 hours.</p>
+        <form onsubmit="submitConsult(event)">
+            <input type="hidden" name="fields[lead_source]" value="Consult message form">
+            <div class="fg"><label for="parent-name">Parent Name</label><input type="text" id="parent-name" name="fields[parent_name]" required></div>
+            <div class="fg"><label for="student-name">Student Name</label><input type="text" id="student-name" name="fields[name]" required></div>
+            <div class="fg"><label for="year-level2">Year Level</label><select id="year-level2" name="fields[year_level]" required><option value="">Select…</option><option>Year 10</option><option>Year 11</option><option>Year 12</option></select></div>
+            <div class="fg"><label for="subjects-input">Subjects of Interest</label><input type="text" id="subjects-input" name="fields[subjects]" placeholder="e.g. Biology, English Language" required></div>
+            <div class="fg"><label for="email2">Email</label><input type="email" id="email2" name="fields[email]" required></div>
+            <div class="fg"><label for="phone2">Phone</label><input type="tel" id="phone2" name="fields[phone]" required></div>
+            <button type="submit" class="btn btn-gold btn-block">Request Consultation</button>
+        </form>
+    </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<button class="top-btn" id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+
+<script>
+/* ---------- helpers + safe storage ---------- */
+const $$=s=>document.querySelectorAll(s);
+const mem={};
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return k in mem?mem[k]:null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){mem[k]=v}}};
+function pad(n){return String(n).padStart(2,'0')}
+
+/* ---------- smooth scroll to section ---------- */
+function goTo(id){const t=document.getElementById(id);if(t){const y=t.getBoundingClientRect().top+scrollY-78;scrollTo({top:y,behavior:'smooth'})}closeMobile()}
+
+/* ---------- mobile menu ---------- */
+const burger=document.getElementById('burger'),mMenu=document.getElementById('mMenu');
+function toggleMobile(){burger.classList.toggle('open');mMenu.classList.toggle('open')}
+function closeMobile(){burger.classList.remove('open');mMenu.classList.remove('open')}
+
+/* ---------- video embed ----------
+   ►► TO ADD YOUR VIDEO: paste a YouTube or Vimeo link (or just the ID) into VIDEO below.
+      Examples that all work:
+        'https://youtu.be/dQw4w9WgXcQ'
+        'https://www.youtube.com/watch?v=dQw4w9WgXcQ'
+        'dQw4w9WgXcQ'
+        'https://vimeo.com/123456789'
+      Leave it '' to keep the placeholder. (Wistia/Loom: paste their iframe straight into #videoSlot.)            */
+const VIDEO='';   // <-- put your YouTube/Vimeo link or ID here
+function videoEmbedSrc(v){
+  if(!v) return '';
+  const yt=v.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([A-Za-z0-9_-]{11})/);
+  if(yt) return `https://www.youtube.com/embed/${yt[1]}?autoplay=1&rel=0&modestbranding=1`;
+  if(/^[A-Za-z0-9_-]{11}$/.test(v)) return `https://www.youtube.com/embed/${v}?autoplay=1&rel=0&modestbranding=1`;
+  const vm=v.match(/vimeo\.com\/(?:video\/)?(\d+)/)||(/^\d+$/.test(v)?[null,v]:null);
+  if(vm) return `https://player.vimeo.com/video/${vm[1]}?autoplay=1&title=0&byline=0`;
+  return '';
+}
+function loadVideo(){
+  const slot=document.getElementById('videoSlot');
+  const src=videoEmbedSrc(VIDEO.trim());
+  if(src){
+    slot.innerHTML=`<iframe src="${src}" title="N.C Tutoring: How it works" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
+  }else{
+    toastMsg("Add your video: open the file, set the VIDEO constant to your YouTube/Vimeo link. For now, scrolling to the survey.");
+    goTo('survey');
+  }
+}
+
+/* ---------- Stripe payments (no backend, no secret key) ----------
+   ►► TO TAKE PAYMENTS: in Stripe Dashboard → Payment Links → create one link per
+      program, then paste the URLs below. Leave '' to keep the button as "Enquire"
+      (it just scrolls to booking, same placeholder behaviour as the video).
+      ⚠️ Only paste the public payment-link URL (https://buy.stripe.com/...).
+         NEVER put a secret key (sk_live_… / sk_test_…) anywhere on this page.            */
+const STRIPE_LINKS={
+  silver:'',   // Recurring price: A$600 every 5 weeks  (=$120/wk)  → paste 'https://buy.stripe.com/...'
+  gold:''      // Recurring price: A$800 every 5 weeks  (=$160/wk)  → paste 'https://buy.stripe.com/...'
+  // Ad-Hoc has no link; its button opens the contact form.
+};
+function applyStripe(){
+  document.querySelectorAll('.prog-cta').forEach(b=>{
+    const url=STRIPE_LINKS[b.dataset.plan];
+    if(url){
+      b.textContent='Enrol Now →';
+      b.onclick=()=>window.open(url,'_blank','noopener');
+      if(!(b.nextElementSibling&&b.nextElementSibling.classList.contains('prog-secure'))){
+        const s=document.createElement('div');
+        s.className='prog-secure';
+        s.innerHTML='<svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11 V7 a4 4 0 0 1 8 0 v4"/></svg> Secure checkout · powered by Stripe';
+        b.after(s);
+      }
+    }else{
+      b.onclick=()=>goTo('booking');   // placeholder until a link is added
+    }
+  });
+}
+applyStripe();
+
+/* ---------- modals ---------- */
+function openConsult(){document.getElementById('consultModal').classList.add('active')}
+function closeConsult(){document.getElementById('consultModal').classList.remove('active')}
+function closeEmailGate(){document.getElementById('leadModal').classList.remove('active');pend=null}
+document.getElementById('consultModal').addEventListener('click',e=>{if(e.target.id==='consultModal')closeConsult()});
+document.getElementById('leadModal').addEventListener('click',e=>{if(e.target.id==='leadModal')closeEmailGate()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeConsult();closeEmailGate();closeMobile()}});
+
+/* ---------- toast ---------- */
+let tT;function toastMsg(m,k){const t=document.getElementById('toast');t.textContent=m;t.className='toast show'+(k?' '+k:'');clearTimeout(tT);tT=setTimeout(()=>t.classList.remove('show'),4500)}
+
+/* ---------- MailerLite ---------- */
+const ML='https://assets.mailerlite.com/jsonp/2325714/forms/186773935862318147/subscribe';
+async function postML(form){try{await fetch(ML,{method:'POST',mode:'no-cors',body:new FormData(form)})}catch(err){}}
+
+/* ====================================================
+   SURVEY (multi-step)
+   ==================================================== */
+const svAnswers={};
+let svStep=1;const SV_TOTAL=6;
+function svRender(){
+  $$('.sv-step').forEach(s=>s.classList.remove('active'));
+  const cur=document.querySelector('.sv-step[data-step="'+svStep+'"]');
+  if(cur)cur.classList.add('active');
+  const pct=Math.round(((svStep-1)/SV_TOTAL)*100);
+  document.getElementById('svBar').style.width=Math.max(pct,8)+'%';
+  document.getElementById('svCount').textContent='Question '+svStep+' of '+SV_TOTAL;
+  document.getElementById('svBack').disabled=(svStep===1);
+  document.getElementById('svNav').style.display='flex';
+}
+function svNext(){
+  if(svStep<SV_TOTAL){svStep++;svRender();}
+}
+function svPrev(){
+  if(svStep>1){svStep--;svRender();}
+}
+/* option buttons auto-advance */
+$$('.sv-opt').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const key=btn.dataset.key,val=btn.dataset.val;
+    svAnswers[key]=val;
+    if(key==='availability')svAnswers.disqualified=(btn.dataset.dq==='1');
+    // visual select within this step
+    btn.closest('.sv-step').querySelectorAll('.sv-opt').forEach(o=>o.classList.remove('sel'));
+    btn.classList.add('sel');
+    setTimeout(svNext,180);
+  });
+});
+function submitSurvey(e){
+  e.preventDefault();
+  const f=e.target,b=f.querySelector('button[type=submit]');
+  // map answers into hidden fields
+  document.getElementById('svHidSubject').value=svAnswers.subject||'';
+  document.getElementById('svHidYear').value=svAnswers.year||'';
+  document.getElementById('svHidLevel').value=svAnswers.level||'';
+  document.getElementById('svHidGoal').value=svAnswers.goal||'';
+  document.getElementById('svHidAvail').value=svAnswers.availability||'';
+  const qualified=!svAnswers.disqualified;
+  document.getElementById('svHidQualified').value=qualified?'Qualified':'Not ready / nurture';
+  b.disabled=true;b.textContent='Sending…';
+  postML(f).finally(()=>{
+    // build summary chips
+    const chips=[svAnswers.subject,svAnswers.year,svAnswers.goal].filter(Boolean).map(x=>'<span>'+x+'</span>').join('');
+    document.getElementById('svSummary').innerHTML=chips;
+    // show the right final step (qualified -> booking, otherwise -> nurture)
+    $$('.sv-step').forEach(s=>s.classList.remove('active'));
+    document.querySelector('.sv-step[data-step="'+(qualified?'done':'dq')+'"]').classList.add('active');
+    document.getElementById('svBar').style.width='100%';
+    document.getElementById('svCount').textContent='Complete';
+    document.getElementById('svNav').style.display='none';
+    if(qualified){
+      unlockBooking();
+      toastMsg("Got it, your details are saved. Pick a consultation time below.","ok");
+      setTimeout(()=>goTo('booking'),900);
+    }else{
+      toastMsg("Thanks, your details are saved. I'll be in touch when a spot opens.","ok");
+    }
+  });
+}
+svRender();
+
+/* ====================================================
+   CONSULT MESSAGE FORM
+   ==================================================== */
+async function submitConsult(e){
+  e.preventDefault();const f=e.target,b=f.querySelector('button[type=submit]');
+  b.disabled=true;b.textContent='Sending…';
+  await postML(f);
+  toastMsg("Thank you. I'll be in touch within 24 hours to book your consultation.","ok");
+  b.disabled=false;b.textContent='Request Consultation';f.reset();closeConsult();
+}
+
+/* ====================================================
+   CALENDLY inline (lazy-load on view)
+   ==================================================== */
+/* booking unlocks only after a qualified survey submission */
+const BKEY='nctutoring_booking_unlocked_v1';
+function unlockBooking(){const e=document.querySelector('.cal-embed');if(e)e.classList.add('unlocked');store.set(BKEY,'1')}
+if(store.get(BKEY)==='1')unlockBooking();
+let calLoaded=false;
+function initCalendly(){
+  if(calLoaded)return;
+  const el=document.getElementById('calInline');
+  if(window.Calendly&&el){
+    Calendly.initInlineWidget({url:el.dataset.url,parentElement:el});
+    calLoaded=true;
+  }
+}
+const calObs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){
+  // wait for Calendly script if still loading
+  const tryInit=()=>{if(window.Calendly){initCalendly();}else{setTimeout(tryInit,400);}};
+  tryInit();calObs.disconnect();
+}})},{threshold:.15});
+calObs.observe(document.getElementById('booking'));
+
+/* ====================================================
+   TERM COUNTDOWN
+   ==================================================== */
+const TERM_3_DATE=new Date('2026-07-27T09:00:00+10:00');
+/* keep the hero "intake closes" badge in sync with the term date */
+(function(){const el=document.getElementById('urgCloseLabel');if(el)el.textContent=TERM_3_DATE.toLocaleDateString('en-AU',{weekday:'short',day:'numeric',month:'short'});})();
+function updCd(){const d=TERM_3_DATE-new Date();const set=(i,v)=>{const el=document.getElementById(i);if(el)el.textContent=v};if(d<=0){set('cdDays','00');set('cdHours','00');set('cdMins','00');set('cdSecs','00');const e=document.getElementById('cdEyebrow');if(e)e.textContent='VCE 2026 · Enrolments Open';const l=document.getElementById('termDateLabel');if(l)l.textContent='Term 3 is underway';return}set('cdDays',pad(Math.floor(d/864e5)));set('cdHours',pad(Math.floor(d%864e5/36e5)));set('cdMins',pad(Math.floor(d%36e5/6e4)));set('cdSecs',pad(Math.floor(d%6e4/1e3)))}
+updCd();setInterval(updCd,1000);
+
+/* ====================================================
+   MARQUEE
+   ==================================================== */
+const mqI=['Biology 49 Raw','English Language 49 Raw · Rank 1','English 48 Raw · Rank 1','Maths Methods 48.4 Scaled','Chemistry 48 Scaled','ATAR 99.80','ATAR 99.85','Two Medicine Students','Top 0.1% Nationally','22+ Proprietary Booklets'];
+const mg='<div class="m-g">'+mqI.map(t=>`<span>${t}<i>✦</i></span>`).join('')+'</div>';
+document.getElementById('mTrack').innerHTML=mg+mg;
+
+/* ====================================================
+   SUBJECT CHIPS
+   ==================================================== */
+const chip=(id,a)=>{const el=document.getElementById(id);if(el)el.innerHTML=a.map(t=>`<span>${t}</span>`).join('')};
+chip('chips-bio',['Membrane Transport','DNA & Replication','Gene Expression','Enzyme Function','Photosynthesis & Respiration','Immunity & Disease','Heredity','Biotechnology','Evolution','Phylogenetics']);
+chip('chips-chem',['Atomic Structure','Chemical Bonding','Stoichiometry','Organic Pathways','Equilibrium','Acids, Bases & pH','Redox & Electrochemistry','Analytical Techniques']);
+chip('chips-eng',['Phonetics & Phonology','Morphology','Syntax','Semantics & Pragmatics','Discourse Analysis','Language & Identity','Language Change','Analytical Commentary','Essay Structure']);
+chip('chips-eng12',['Text Response','Argument Analysis','Comparative','Creative Writing','Essay Framework','Quote Banks','Textual Evidence','Exam Timing']);
+chip('chips-meth',['Functions & Graphs','Calculus','Probability','CAS Technique','SAC Strategy','Method Marks','Past-VCAA Drills','Exam Timing']);
+chip('chips-fr',['Rapport','Article','Journal Intime','Lettre Formelle','Verb Conjugation','Subjunctive & Conditional','Idioms','Oral Strategy','DELF B1/B2']);
+chip('chips-ita',['Relazione','Articolo','Diario','Congiuntivo','Register (Tu vs Lei)','Idioms & Proverbs','SAC Phrase Banks','Oral Exam','CILS B1']);
+
+/* ====================================================
+   "COMING SOON" sample sections
+   ==================================================== */
+
+
+/* ====================================================
+   5-MINUTE UNLOCK TIMER
+   ==================================================== */
+const UNLOCK_SEC=300,SKEY='nctutoring_unlock_state_v1';
+let us;try{us=JSON.parse(store.get(SKEY))||{elapsed:0,unlocked:false}}catch(e){us={elapsed:0,unlocked:false}}
+function applyUnlock(){if(!us.unlocked)return;const c=document.getElementById('unlockCard');if(c)c.classList.add('unlocked');$$('.dl').forEach(b=>b.classList.remove('locked'));$$('.res').forEach(r=>r.classList.remove('locked'));$$('.rtag').forEach(t=>{t.className='rtag u';t.textContent='Free'})}
+function updUnlock(){const rem=Math.max(UNLOCK_SEC-(us.elapsed||0),0);const m=document.getElementById('utMins'),s=document.getElementById('utSecs');if(m)m.textContent=pad(Math.floor(rem/60));if(s)s.textContent=pad(rem%60);const pct=Math.min(100,Math.round((us.elapsed||0)/UNLOCK_SEC*100));const bar=document.getElementById('unlockProgressBar');if(bar)bar.style.width=pct+'%';const txt=document.getElementById('unlockProgressText');if(txt)txt.textContent=pct+'% · '+(pct<100?'keep exploring':'complete');if(rem<=0&&!us.unlocked){us.unlocked=true;store.set(SKEY,JSON.stringify(us));applyUnlock()}}
+updUnlock();applyUnlock();
+setInterval(()=>{if(us.unlocked||document.hidden)return;us.elapsed=Math.min(UNLOCK_SEC,(us.elapsed||0)+1);store.set(SKEY,JSON.stringify(us));updUnlock()},1000);
+
+/* ====================================================
+   EMAIL-GATED DOWNLOADS
+   ==================================================== */
+const EKEY='nctutoring_lead_email_v1';
+let pend=null;
+function openGate(i){pend=i;document.getElementById('leadFileName').textContent=i.name;document.getElementById('leadHiddenFile').value=i.name;document.getElementById('leadHiddenUrl').value=i.url;document.getElementById('leadModal').classList.add('active')}
+async function submitLeadForm(e){e.preventDefault();const f=e.target,b=f.querySelector('button[type=submit]');b.disabled=true;b.textContent='Sending…';await postML(f);const em=f.querySelector('#leadEmail').value.trim();store.set(EKEY,em);if(pend)window.open(pend.url,'_blank');toastMsg("Booklet downloading. You won't be asked again on this device.","ok");b.disabled=false;b.textContent='Get the booklet →';f.reset();closeEmailGate()}
+document.addEventListener('click',e=>{const btn=e.target.closest('.dl');if(!btn)return;e.preventDefault();if(btn.classList.contains('locked')){toastMsg("This booklet unlocks after 5 minutes browsing the site. The timer is in the Free Resources section.");return}const url=btn.dataset.file;const name=btn.closest('.res').querySelector('h4').textContent.trim();if(store.get(EKEY)){window.open(url,'_blank');return}openGate({url,name})});
+
+/* ---------- free-resource tabs ---------- */
+$$('.fr-tab').forEach(t=>t.addEventListener('click',()=>{$$('.fr-tab').forEach(x=>x.classList.remove('active'));t.classList.add('active');$$('.fr-content-section').forEach(s=>s.classList.remove('active'));document.getElementById('fr-'+t.dataset.subject).classList.add('active')}));
+
+/* ====================================================
+   SCROLL: nav, progress, back-to-top
+   ==================================================== */
+const navEl=document.getElementById('nav'),prog=document.getElementById('progress'),topBtn=document.getElementById('topBtn');
+addEventListener('scroll',()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;navEl.classList.toggle('scrolled',y>40);prog.style.width=(h>0?y/h*100:0)+'%';topBtn.classList.toggle('show',y>700)},{passive:true});
+
+/* ---------- reveal + counters ---------- */
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+$$('[data-reveal]').forEach(el=>io.observe(el));
+function runCount(el){const t=parseFloat(el.dataset.count),d=+(el.dataset.dec||0),suf=el.dataset.suf||'',dur=1700,st=performance.now();const fmt=n=>(d?n.toFixed(d):Math.round(n).toLocaleString('en-AU'))+suf;function f(now){const p=Math.min((now-st)/dur,1),e2=1-Math.pow(1-p,3);el.textContent=fmt(t*e2);if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+const cio=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){runCount(e.target);cio.unobserve(e.target)}})},{threshold:.4});
+$$('[data-count]').forEach(el=>cio.observe(el));
+</script>
+</body>
+</html>
